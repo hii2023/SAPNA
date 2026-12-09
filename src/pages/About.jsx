@@ -90,6 +90,9 @@ export default function About() {
               <p>
                 Today, Sapna's Art Studio is my full-time life. I make macrame wall hangings, travel-inspired watercolour paintings, and botanical embroidery hoops. I run sold-out workshops every week, ship pieces across India, and wake up every morning grateful that I finally let myself be an artist.
               </p>
+              <p>
+                Food is my other love. In 2023 I started <a href="https://nosh7.in/" className="about-inline-link">NOSH7</a>, a healthy meal subscription kitchen in Ahmedabad, so busy people can eat a fresh, balanced pure veg meal without shopping or cooking every day. You can read <a href="https://nosh7.in/about.html" className="about-inline-link">the story behind NOSH7</a> on its website.
+              </p>
             </div>
           </div>
         </div>

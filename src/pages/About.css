@@ -298,3 +298,6 @@
   font-weight: 500;
 }
 .about-practice-list li i { color: var(--terracotta, #C4714A); }
+
+.about-inline-link { color: var(--terracotta); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.about-inline-link:hover { color: var(--terracotta-light); }
